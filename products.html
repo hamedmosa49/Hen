@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>الوجبة الذهبية | المنتجات</title>
+
+    <link rel="stylesheet" href="Css/products.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            الوجبة الذهبية
+        </a>
+
+        <nav class="nav-links">
+            <a href="home.html">الرئيسية</a>
+            <a href="products.html" class="active">المنتجات</a>
+            <a href="home.html#branches">فروعنا</a>
+        </nav>
+
+        <button class="cart-button" id="cartButton">
+            🛒
+            <span id="cartCount">0</span>
+        </button>
+
+        <button class="menu-btn" aria-label="فتح القائمة">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= PAGE HERO ================= -->
+
+        <section class="products-hero">
+
+            <span>قائمتنا</span>
+
+            <h1>
+                اختار وجبتك المفضلة
+            </h1>
+
+            <p>
+                مذاق أصلي، مكونات طازجة، ووجبات محضرة
+                خصيصًا لتناسب ذوقك.
+            </p>
+
+        </section>
+
+
+        <!-- ================= PRODUCTS ================= -->
+
+        <section class="products-section">
+
+            <div class="products-grid">
+
+
+                <!-- 01 Broasted -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="Images/Chicken.jpg" alt="فراخ بروست">
+
+                        <span class="product-number">
+                            01
+                        </span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            فراخ بروست
+                        </span>
+
+                        <h2>
+                            بروست الوجبة الذهبية
+                        </h2>
+
+                        <p>
+                            قطع دجاج مقرمشة بتتبيلة مميزة
+                            مع مذاق غني وشهي.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                5.00 JD
+                            </strong>
+
+                            <button class="add-cart" data-name="بروست الوجبة الذهبية" data-price="5"
+                                data-image="images/broasted.jpg">
+                                🛒 أضف للسلة
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 02 Grills -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="Images/Kufta.jpg" alt="مشاوي">
+
+                        <span class="product-number">
+                            02
+                        </span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            مشاوي
+                        </span>
+
+                        <h2>
+                            مشاوي مشكلة
+                        </h2>
+
+                        <p>
+                            تشكيلة من المشاوي المحضرة
+                            بعناية وعلى حرارة مثالية.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                7.00 JD
+                            </strong>
+
+                            <button class="add-cart" data-name="مشاوي مشكلة" data-price="7"
+                                data-image="images/grills.jpg">
+                                🛒 أضف للسلة
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 03 Rice -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="Images/rice.jpg" alt="وجبات الأرز">
+
+                        <span class="product-number">
+                            03
+                        </span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            رز
+                        </span>
+
+                        <h2>
+                            وجبة أرز بالدجاج
+                        </h2>
+
+                        <p>
+                            أرز متبل مع دجاج شهي في وجبة
+                            متكاملة ومشبعة.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                4.50 JD
+                            </strong>
+
+                            <button class="add-cart" data-name="وجبة أرز بالدجاج" data-price="4.5"
+                                data-image="images/rice.jpg">
+                                🛒 أضف للسلة
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 04 Sandwich -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="Images/sandwish.jpg" alt="ساندويتش">
+
+                        <span class="product-number">
+                            04
+                        </span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            ساندويتش
+                        </span>
+
+                        <h2>
+                            ساندويتش دجاج
+                        </h2>
+
+                        <p>
+                            ساندويتش طازج بحشوة غنية وصوص
+                            خاص بطعم لا يُنسى.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                3.50 JD
+                            </strong>
+
+                            <button class="add-cart" data-name="ساندويتش دجاج" data-price="3.5"
+                                data-image="images/sandwich.jpg">
+                                🛒 أضف للسلة
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 05 Shawarma -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="Images/shawerma.jpg" alt="شاورما">
+
+                        <span class="product-number">
+                            05
+                        </span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            شاورما
+                        </span>
+
+                        <h2>
+                            شاورما الوجبة الذهبية
+                        </h2>
+
+                        <p>
+                            شاورما بتتبيلة خاصة وخبز طازج
+                            مع صوصات مميزة.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                3.00 JD
+                            </strong>
+
+                            <button class="add-cart" data-name="شاورما الوجبة الذهبية" data-price="3"
+                                data-image="images/shawarma.jpg">
+                                🛒 أضف للسلة
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- 06 Fries -->
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="Images/fries.jpg" alt="بطاطس">
+
+                        <span class="product-number">
+                            06
+                        </span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            بطاطس
+                        </span>
+
+                        <h2>
+                            بطاطس ذهبية
+                        </h2>
+
+                        <p>
+                            بطاطس مقرمشة وذهبية، مناسبة
+                            كإضافة مثالية لأي وجبة.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                1.50 JD
+                            </strong>
+
+                            <button class="add-cart" data-name="بطاطس ذهبية" data-price="1.5"
+                                data-image="images/fries.jpg">
+                                🛒 أضف للسلة
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= CART ================= -->
+
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+
+            <h2>
+                سلة الطلب
+            </h2>
+
+            <button id="closeCart">
+                ×
+            </button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems">
+
+            <div class="empty-cart">
+                السلة فارغة 🛒
+            </div>
+
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>
+                    الإجمالي
+                </span>
+
+                <strong id="cartTotal">
+                    0.00 JD
+                </strong>
+
+            </div>
+
+            <button class="complete-order" id="completeOrder">
+                إكمال الطلب
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= OVERLAY ================= -->
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>
+                    الوجبة الذهبية
+                </h2>
+
+                <p>
+                    اختبر الطعم الأصلي.
+                </p>
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    الرئيسية
+                </a>
+
+                <a href="products.html">
+                    المنتجات
+                </a>
+
+                <a href="home.html#branches">
+                    فروعنا
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 الوجبة الذهبية — جميع الحقوق محفوظة
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="Js/products.js"></script>
+
+</body>
+
+</html>
